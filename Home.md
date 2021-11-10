@@ -1,6 +1,6 @@
 # Server MQTT
 
-### Disciplina: Rețele de Calculatoare Proiect
+**Disciplina: Rețele de Calculatoare Proiect**
 
 Contribuitori:
 
@@ -10,4 +10,4 @@ Contribuitori:
 
 Profesor coordonator: **Nicolae-Alexandru Botezatu**
 
-### [Universitatea Tehnică "Gheorghe Asachi" Iași, Facultatea de Automatică și Calculatoare](https://ac.tuiasi.ro/)
+**[Universitatea Tehnică "Gheorghe Asachi" Iași, Facultatea de Automatică și Calculatoare](https://ac.tuiasi.ro/)**
