@@ -4,8 +4,8 @@
 
 Contribuitori:
 
-1. * **Grabovschi Adrian-Marian**
-1. * **Luca Silviu-Catalin**
+* **Grabovschi Adrian-Marian**
+* **Luca Silviu-Catalin**
 
 
 Profesor coordonator: **Nicolae-Alexandru Botezatu**
